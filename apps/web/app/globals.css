@@ -63,11 +63,12 @@ body { color: var(--ink); font-family: var(--font-body), system-ui, sans-serif; 
 @keyframes sglow { 50% { filter: drop-shadow(0 0 4px #fff) drop-shadow(0 0 12px #c9a0ff) drop-shadow(0 0 30px #9b5cff); } }
 
 .brand {
-  display: flex; align-items: center; gap: .34em; margin: clamp(.8rem, 2vw, 1.4rem) 0 0;
+  display: flex; align-items: center; gap: .16em; margin: clamp(.8rem, 2vw, 1.4rem) 0 0;
   font: 400 clamp(3.2rem, 9.2vw, 8.25rem)/1 var(--font-brand), sans-serif; color: var(--ink);
   text-shadow: 0 0 3px #fff, 0 0 12px #e2ccff, 0 0 28px var(--violet), 0 0 60px rgba(140,80,255,.6);
   animation: glow 6s ease-in-out infinite;
 }
+.brand > span { letter-spacing: .16em; margin-right: -.16em; }
 .brand-a { height: .78em; width: auto; overflow: visible; filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 12px #e2ccff) drop-shadow(0 0 28px var(--violet)); }
 @keyframes glow { 50% { text-shadow: 0 0 2px #fff, 0 0 8px #e2ccff, 0 0 20px var(--violet), 0 0 44px rgba(140,80,255,.45); } }
 
